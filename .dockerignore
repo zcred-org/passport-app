@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+dist
+build
+
+# Logs & env
+*.log
+.env
+.env.*
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Misc
+.git
+.gitignore
+coverage
+.vscode
+.idea
+*.md

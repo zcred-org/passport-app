@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "npx tsc",
+    "test": "npx vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.0",
+  "dependencies": {
+    "dotenv": "17.4.2",
+    "fastify": "5.8.4",
+    "o1js": "2.14.0",
+    "zod": "4.3.6",
+    "shared": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "4.1.4",
+    "@vercel/ncc": "0.38.4"
+  }
+}
